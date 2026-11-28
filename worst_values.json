@@ -51,9 +51,9 @@
   },
   {
     "Value":46.0,
-    "Industry Rank":13,
+    "Industry Rank":14,
     "FFA Rank":21,
-    "Diff":-8,
+    "Diff":-7,
     "Player":"Zay Flowers",
     "Rookie":"",
     "Pos":"WR",
@@ -71,9 +71,9 @@
   },
   {
     "Value":44.0,
-    "Industry Rank":14,
+    "Industry Rank":13,
     "FFA Rank":24,
-    "Diff":-10,
+    "Diff":-11,
     "Player":"Tee Higgins",
     "Rookie":"",
     "Pos":"WR",
@@ -131,9 +131,9 @@
   },
   {
     "Value":28.0,
-    "Industry Rank":9,
+    "Industry Rank":11,
     "FFA Rank":19,
-    "Diff":-10,
+    "Diff":-8,
     "Player":"Christian McCaffrey",
     "Rookie":"",
     "Pos":"RB",
@@ -171,9 +171,9 @@
   },
   {
     "Value":23.0,
-    "Industry Rank":36,
+    "Industry Rank":38,
     "FFA Rank":40,
-    "Diff":-4,
+    "Diff":-2,
     "Player":"D.J. Moore",
     "Rookie":"",
     "Pos":"WR",
@@ -231,23 +231,13 @@
   },
   {
     "Value":16.0,
-    "Industry Rank":11,
+    "Industry Rank":10,
     "FFA Rank":26,
-    "Diff":-15,
+    "Diff":-16,
     "Player":"Jonah Coleman",
     "Rookie":"Rookie",
     "Pos":"RB",
     "Team":"Washington"
-  },
-  {
-    "Value":15.0,
-    "Industry Rank":49,
-    "FFA Rank":55,
-    "Diff":-6,
-    "Player":"Chris Rodriguez",
-    "Rookie":"",
-    "Pos":"WR",
-    "Team":"Louisville"
   },
   {
     "Value":15.0,
@@ -260,14 +250,14 @@
     "Team":"USC"
   },
   {
-    "Value":13.0,
-    "Industry Rank":35,
-    "FFA Rank":65,
-    "Diff":-30,
-    "Player":"Jalen Coker",
+    "Value":15.0,
+    "Industry Rank":49,
+    "FFA Rank":55,
+    "Diff":-6,
+    "Player":"Chris Rodriguez",
     "Rookie":"",
     "Pos":"WR",
-    "Team":"CAR"
+    "Team":"Louisville"
   },
   {
     "Value":13.0,
@@ -280,14 +270,14 @@
     "Team":"SF"
   },
   {
-    "Value":12.0,
-    "Industry Rank":48,
-    "FFA Rank":69,
-    "Diff":-21,
-    "Player":"Malachi Fields",
-    "Rookie":"Rookie",
+    "Value":13.0,
+    "Industry Rank":35,
+    "FFA Rank":65,
+    "Diff":-30,
+    "Player":"Jalen Coker",
+    "Rookie":"",
     "Pos":"WR",
-    "Team":"Notre Dame"
+    "Team":"CAR"
   },
   {
     "Value":12.0,
@@ -298,6 +288,16 @@
     "Rookie":"",
     "Pos":"WR",
     "Team":"NYJ"
+  },
+  {
+    "Value":12.0,
+    "Industry Rank":47,
+    "FFA Rank":69,
+    "Diff":-22,
+    "Player":"Malachi Fields",
+    "Rookie":"Rookie",
+    "Pos":"WR",
+    "Team":"Notre Dame"
   },
   {
     "Value":11.0,
@@ -331,13 +331,13 @@
   },
   {
     "Value":10.0,
-    "Industry Rank":13,
-    "FFA Rank":36,
-    "Diff":-23,
-    "Player":"Chuba Hubbard",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"CAR"
+    "Industry Rank":12,
+    "FFA Rank":14,
+    "Diff":-2,
+    "Player":"Fernando Mendoza",
+    "Rookie":"Rookie",
+    "Pos":"QB",
+    "Team":"Indiana"
   },
   {
     "Value":10.0,
@@ -351,13 +351,13 @@
   },
   {
     "Value":10.0,
-    "Industry Rank":12,
-    "FFA Rank":14,
-    "Diff":-2,
-    "Player":"Fernando Mendoza",
-    "Rookie":"Rookie",
-    "Pos":"QB",
-    "Team":"Indiana"
+    "Industry Rank":25,
+    "FFA Rank":35,
+    "Diff":-10,
+    "Player":"Jaylen Warren",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"PIT"
   },
   {
     "Value":10.0,
@@ -371,13 +371,13 @@
   },
   {
     "Value":10.0,
-    "Industry Rank":25,
-    "FFA Rank":35,
-    "Diff":-10,
-    "Player":"Jaylen Warren",
+    "Industry Rank":15,
+    "FFA Rank":36,
+    "Diff":-21,
+    "Player":"Chuba Hubbard",
     "Rookie":"",
     "Pos":"RB",
-    "Team":"PIT"
+    "Team":"CAR"
   },
   {
     "Value":10.0,
@@ -391,16 +391,6 @@
   },
   {
     "Value":9.0,
-    "Industry Rank":38,
-    "FFA Rank":79,
-    "Diff":-41,
-    "Player":"Germie Bernard",
-    "Rookie":"Rookie",
-    "Pos":"WR",
-    "Team":"Alabama"
-  },
-  {
-    "Value":9.0,
     "Industry Rank":32,
     "FFA Rank":80,
     "Diff":-48,
@@ -408,6 +398,16 @@
     "Rookie":"Rookie",
     "Pos":"WR",
     "Team":"UDFA"
+  },
+  {
+    "Value":9.0,
+    "Industry Rank":36,
+    "FFA Rank":79,
+    "Diff":-43,
+    "Player":"Germie Bernard",
+    "Rookie":"Rookie",
+    "Pos":"WR",
+    "Team":"Alabama"
   },
   {
     "Value":8.0,
@@ -451,16 +451,6 @@
   },
   {
     "Value":7.0,
-    "Industry Rank":13,
-    "FFA Rank":15,
-    "Diff":-2,
-    "Player":"Terrance Ferguson",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"LAR"
-  },
-  {
-    "Value":7.0,
     "Industry Rank":47,
     "FFA Rank":51,
     "Diff":-4,
@@ -491,9 +481,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":14,
+    "Industry Rank":13,
     "FFA Rank":19,
-    "Diff":-5,
+    "Diff":-6,
     "Player":"Brenton Strange",
     "Rookie":"",
     "Pos":"TE",
@@ -631,9 +621,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":20,
+    "Industry Rank":19,
     "FFA Rank":33,
-    "Diff":-13,
+    "Diff":-14,
     "Player":"Michael Mayer",
     "Rookie":"",
     "Pos":"TE",

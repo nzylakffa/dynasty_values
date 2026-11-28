@@ -51,9 +51,9 @@
   },
   {
     "Value":70.0,
-    "Industry Rank":10,
+    "Industry Rank":9,
     "FFA Rank":5,
-    "Diff":5,
+    "Diff":4,
     "Player":"De'Von Achane",
     "Rookie":"",
     "Pos":"RB",
@@ -131,9 +131,9 @@
   },
   {
     "Value":54.0,
-    "Industry Rank":49,
+    "Industry Rank":48,
     "FFA Rank":15,
-    "Diff":34,
+    "Diff":33,
     "Player":"Brian Thomas Jr.",
     "Rookie":"",
     "Pos":"WR",
@@ -141,9 +141,9 @@
   },
   {
     "Value":53.0,
-    "Industry Rank":26,
+    "Industry Rank":25,
     "FFA Rank":16,
-    "Diff":10,
+    "Diff":9,
     "Player":"Rome Odunze",
     "Rookie":"",
     "Pos":"WR",
@@ -151,9 +151,9 @@
   },
   {
     "Value":52.0,
-    "Industry Rank":25,
+    "Industry Rank":26,
     "FFA Rank":17,
-    "Diff":8,
+    "Diff":9,
     "Player":"Jameson Williams",
     "Rookie":"",
     "Pos":"WR",
@@ -200,16 +200,6 @@
     "Team":"NE"
   },
   {
-    "Value":41.0,
-    "Industry Rank":14,
-    "FFA Rank":12,
-    "Diff":2,
-    "Player":"Breece Hall",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"NYJ"
-  },
-  {
     "Value":40.0,
     "Industry Rank":50,
     "FFA Rank":26,
@@ -251,9 +241,9 @@
   },
   {
     "Value":35.0,
-    "Industry Rank":47,
+    "Industry Rank":49,
     "FFA Rank":29,
-    "Diff":18,
+    "Diff":20,
     "Player":"Marvin Harrison Jr.",
     "Rookie":"",
     "Pos":"WR",
@@ -281,9 +271,9 @@
   },
   {
     "Value":30.0,
-    "Industry Rank":37,
+    "Industry Rank":36,
     "FFA Rank":16,
-    "Diff":21,
+    "Diff":20,
     "Player":"Josh Jacobs",
     "Rookie":"",
     "Pos":"RB",
@@ -451,9 +441,9 @@
   },
   {
     "Value":14.0,
-    "Industry Rank":22,
+    "Industry Rank":21,
     "FFA Rank":10,
-    "Diff":12,
+    "Diff":11,
     "Player":"Oronde Gadsden",
     "Rookie":"",
     "Pos":"TE",
@@ -461,9 +451,9 @@
   },
   {
     "Value":12.0,
-    "Industry Rank":36,
+    "Industry Rank":37,
     "FFA Rank":30,
-    "Diff":6,
+    "Diff":7,
     "Player":"Rhamondre Stevenson",
     "Rookie":"",
     "Pos":"RB",
@@ -521,6 +511,16 @@
   },
   {
     "Value":8.0,
+    "Industry Rank":24,
+    "FFA Rank":13,
+    "Diff":11,
+    "Player":"Jake Ferguson",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"DAL"
+  },
+  {
+    "Value":8.0,
     "Industry Rank":18,
     "FFA Rank":14,
     "Diff":4,
@@ -528,16 +528,6 @@
     "Rookie":"Rookie",
     "Pos":"TE",
     "Team":"Vanderbilt"
-  },
-  {
-    "Value":8.0,
-    "Industry Rank":21,
-    "FFA Rank":13,
-    "Diff":8,
-    "Player":"Jake Ferguson",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"DAL"
   },
   {
     "Value":8.0,
@@ -591,9 +581,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":24,
+    "Industry Rank":23,
     "FFA Rank":20,
-    "Diff":4,
+    "Diff":3,
     "Player":"Mason Taylor",
     "Rookie":"",
     "Pos":"TE",
@@ -611,9 +601,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":19,
+    "Industry Rank":20,
     "FFA Rank":17,
-    "Diff":2,
+    "Diff":3,
     "Player":"Chigoziem Okonkwo",
     "Rookie":"",
     "Pos":"TE",
@@ -672,22 +662,22 @@
   {
     "Value":4.0,
     "Industry Rank":45,
-    "FFA Rank":39,
-    "Diff":6,
-    "Player":"Noah Gray",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"KC"
-  },
-  {
-    "Value":4.0,
-    "Industry Rank":46,
     "FFA Rank":43,
-    "Diff":3,
+    "Diff":2,
     "Player":"Ben Sinnott",
     "Rookie":"",
     "Pos":"TE",
     "Team":"WAS"
+  },
+  {
+    "Value":4.0,
+    "Industry Rank":46,
+    "FFA Rank":39,
+    "Diff":7,
+    "Player":"Noah Gray",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"KC"
   },
   {
     "Value":4.0,
