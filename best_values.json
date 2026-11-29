@@ -51,9 +51,9 @@
   },
   {
     "Value":70.0,
-    "Industry Rank":9,
+    "Industry Rank":10,
     "FFA Rank":5,
-    "Diff":4,
+    "Diff":5,
     "Player":"De'Von Achane",
     "Rookie":"",
     "Pos":"RB",
@@ -71,9 +71,9 @@
   },
   {
     "Value":65.0,
-    "Industry Rank":17,
+    "Industry Rank":16,
     "FFA Rank":10,
-    "Diff":7,
+    "Diff":6,
     "Player":"George Pickens",
     "Rookie":"",
     "Pos":"WR",
@@ -131,9 +131,9 @@
   },
   {
     "Value":54.0,
-    "Industry Rank":48,
+    "Industry Rank":49,
     "FFA Rank":15,
-    "Diff":33,
+    "Diff":34,
     "Player":"Brian Thomas Jr.",
     "Rookie":"",
     "Pos":"WR",
@@ -221,9 +221,9 @@
   },
   {
     "Value":38.0,
-    "Industry Rank":6,
+    "Industry Rank":5,
     "FFA Rank":1,
-    "Diff":5,
+    "Diff":4,
     "Player":"Drake Maye",
     "Rookie":"",
     "Pos":"QB",
@@ -241,9 +241,9 @@
   },
   {
     "Value":35.0,
-    "Industry Rank":49,
+    "Industry Rank":48,
     "FFA Rank":29,
-    "Diff":20,
+    "Diff":19,
     "Player":"Marvin Harrison Jr.",
     "Rookie":"",
     "Pos":"WR",
@@ -281,9 +281,9 @@
   },
   {
     "Value":30.0,
-    "Industry Rank":21,
+    "Industry Rank":20,
     "FFA Rank":17,
-    "Diff":4,
+    "Diff":3,
     "Player":"Chase Brown",
     "Rookie":"",
     "Pos":"RB",
@@ -301,9 +301,9 @@
   },
   {
     "Value":28.0,
-    "Industry Rank":40,
+    "Industry Rank":41,
     "FFA Rank":3,
-    "Diff":37,
+    "Diff":38,
     "Player":"Jalon Daniels",
     "Rookie":"Rookie",
     "Pos":"QB",
@@ -341,9 +341,9 @@
   },
   {
     "Value":25.0,
-    "Industry Rank":43,
+    "Industry Rank":42,
     "FFA Rank":38,
-    "Diff":5,
+    "Diff":4,
     "Player":"Jordan Addison",
     "Rookie":"",
     "Pos":"WR",
@@ -351,9 +351,9 @@
   },
   {
     "Value":24.0,
-    "Industry Rank":18,
+    "Industry Rank":17,
     "FFA Rank":6,
-    "Diff":12,
+    "Diff":11,
     "Player":"Justin Herbert",
     "Rookie":"",
     "Pos":"QB",
@@ -421,9 +421,9 @@
   },
   {
     "Value":16.0,
-    "Industry Rank":38,
+    "Industry Rank":37,
     "FFA Rank":27,
-    "Diff":11,
+    "Diff":10,
     "Player":"Mike Washington Jr.",
     "Rookie":"Rookie",
     "Pos":"RB",
@@ -431,9 +431,9 @@
   },
   {
     "Value":14.0,
-    "Industry Rank":17,
+    "Industry Rank":18,
     "FFA Rank":10,
-    "Diff":7,
+    "Diff":8,
     "Player":"Bo Nix",
     "Rookie":"",
     "Pos":"QB",
@@ -441,9 +441,9 @@
   },
   {
     "Value":14.0,
-    "Industry Rank":21,
+    "Industry Rank":22,
     "FFA Rank":10,
-    "Diff":11,
+    "Diff":12,
     "Player":"Oronde Gadsden",
     "Rookie":"",
     "Pos":"TE",
@@ -451,9 +451,9 @@
   },
   {
     "Value":12.0,
-    "Industry Rank":37,
+    "Industry Rank":38,
     "FFA Rank":30,
-    "Diff":7,
+    "Diff":8,
     "Player":"Rhamondre Stevenson",
     "Rookie":"",
     "Pos":"RB",
@@ -491,9 +491,9 @@
   },
   {
     "Value":9.0,
-    "Industry Rank":48,
+    "Industry Rank":49,
     "FFA Rank":38,
-    "Diff":10,
+    "Diff":11,
     "Player":"Rico Dowdle",
     "Rookie":"",
     "Pos":"RB",
@@ -542,12 +542,12 @@
   {
     "Value":6.0,
     "Industry Rank":31,
-    "FFA Rank":21,
-    "Diff":10,
-    "Player":"Gunnar Helm",
+    "FFA Rank":16,
+    "Diff":15,
+    "Player":"Mark Andrews",
     "Rookie":"",
     "Pos":"TE",
-    "Team":"TEN"
+    "Team":"BAL"
   },
   {
     "Value":6.0,
@@ -572,12 +572,12 @@
   {
     "Value":6.0,
     "Industry Rank":30,
-    "FFA Rank":16,
-    "Diff":14,
-    "Player":"Mark Andrews",
+    "FFA Rank":21,
+    "Diff":9,
+    "Player":"Gunnar Helm",
     "Rookie":"",
     "Pos":"TE",
-    "Team":"BAL"
+    "Team":"TEN"
   },
   {
     "Value":6.0,
@@ -591,9 +591,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":39,
+    "Industry Rank":40,
     "FFA Rank":20,
-    "Diff":19,
+    "Diff":20,
     "Player":"Kyler Murray",
     "Rookie":"",
     "Pos":"QB",
@@ -641,9 +641,9 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":49,
+    "Industry Rank":48,
     "FFA Rank":30,
-    "Diff":19,
+    "Diff":18,
     "Player":"Theo Johnson",
     "Rookie":"",
     "Pos":"TE",
@@ -662,18 +662,8 @@
   {
     "Value":4.0,
     "Industry Rank":45,
-    "FFA Rank":43,
-    "Diff":2,
-    "Player":"Ben Sinnott",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"WAS"
-  },
-  {
-    "Value":4.0,
-    "Industry Rank":46,
     "FFA Rank":39,
-    "Diff":7,
+    "Diff":6,
     "Player":"Noah Gray",
     "Rookie":"",
     "Pos":"TE",
@@ -681,9 +671,19 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":48,
+    "Industry Rank":46,
+    "FFA Rank":43,
+    "Diff":3,
+    "Player":"Ben Sinnott",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"WAS"
+  },
+  {
+    "Value":4.0,
+    "Industry Rank":47,
     "FFA Rank":35,
-    "Diff":13,
+    "Diff":12,
     "Player":"Evan Engram",
     "Rookie":"",
     "Pos":"TE",
@@ -692,12 +692,12 @@
   {
     "Value":4.0,
     "Industry Rank":46,
-    "FFA Rank":30,
-    "Diff":16,
-    "Player":"Daniel Jones",
+    "FFA Rank":32,
+    "Diff":14,
+    "Player":"Aaron Rodgers",
     "Rookie":"",
     "Pos":"QB",
-    "Team":"IND"
+    "Team":"PIT"
   },
   {
     "Value":4.0,
@@ -722,11 +722,11 @@
   {
     "Value":4.0,
     "Industry Rank":45,
-    "FFA Rank":32,
-    "Diff":13,
-    "Player":"Aaron Rodgers",
+    "FFA Rank":30,
+    "Diff":15,
+    "Player":"Daniel Jones",
     "Rookie":"",
     "Pos":"QB",
-    "Team":"PIT"
+    "Team":"IND"
   }
 ]
