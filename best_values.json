@@ -40,16 +40,6 @@
     "Team":"LVR"
   },
   {
-    "Value":75.0,
-    "Industry Rank":6,
-    "FFA Rank":4,
-    "Diff":2,
-    "Player":"Jeremiyah Love",
-    "Rookie":"Rookie",
-    "Pos":"RB",
-    "Team":"Notre Dame"
-  },
-  {
     "Value":71.0,
     "Industry Rank":11,
     "FFA Rank":9,
@@ -181,9 +171,9 @@
   },
   {
     "Value":48.0,
-    "Industry Rank":19,
+    "Industry Rank":18,
     "FFA Rank":9,
-    "Diff":10,
+    "Diff":9,
     "Player":"Quinshon Judkins",
     "Rookie":"",
     "Pos":"RB",
@@ -221,9 +211,9 @@
   },
   {
     "Value":40.0,
-    "Industry Rank":48,
+    "Industry Rank":49,
     "FFA Rank":26,
-    "Diff":22,
+    "Diff":23,
     "Player":"A.J. Brown",
     "Rookie":"",
     "Pos":"WR",
@@ -231,9 +221,9 @@
   },
   {
     "Value":39.0,
-    "Industry Rank":42,
+    "Industry Rank":43,
     "FFA Rank":27,
-    "Diff":15,
+    "Diff":16,
     "Player":"Jaylen Waddle",
     "Rookie":"",
     "Pos":"WR",
@@ -291,9 +281,9 @@
   },
   {
     "Value":31.0,
-    "Industry Rank":23,
+    "Industry Rank":24,
     "FFA Rank":15,
-    "Diff":8,
+    "Diff":9,
     "Player":"Cam Skattebo",
     "Rookie":"",
     "Pos":"RB",
@@ -301,9 +291,9 @@
   },
   {
     "Value":30.0,
-    "Industry Rank":24,
+    "Industry Rank":23,
     "FFA Rank":17,
-    "Diff":7,
+    "Diff":6,
     "Player":"Chase Brown",
     "Rookie":"",
     "Pos":"RB",
@@ -371,9 +361,9 @@
   },
   {
     "Value":25.0,
-    "Industry Rank":43,
+    "Industry Rank":41,
     "FFA Rank":38,
-    "Diff":5,
+    "Diff":3,
     "Player":"Jordan Addison",
     "Rookie":"",
     "Pos":"WR",
@@ -451,9 +441,9 @@
   },
   {
     "Value":19.0,
-    "Industry Rank":31,
+    "Industry Rank":32,
     "FFA Rank":24,
-    "Diff":7,
+    "Diff":8,
     "Player":"Derrick Henry",
     "Rookie":"",
     "Pos":"RB",
@@ -498,16 +488,6 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"LAC"
-  },
-  {
-    "Value":12.0,
-    "Industry Rank":32,
-    "FFA Rank":30,
-    "Diff":2,
-    "Player":"Rhamondre Stevenson",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"NE"
   },
   {
     "Value":11.0,
@@ -561,9 +541,9 @@
   },
   {
     "Value":8.0,
-    "Industry Rank":23,
+    "Industry Rank":25,
     "FFA Rank":13,
-    "Diff":10,
+    "Diff":12,
     "Player":"Jake Ferguson",
     "Rookie":"",
     "Pos":"TE",
@@ -641,9 +621,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":28,
+    "Industry Rank":29,
     "FFA Rank":21,
-    "Diff":7,
+    "Diff":8,
     "Player":"Gunnar Helm",
     "Rookie":"",
     "Pos":"TE",
@@ -718,16 +698,6 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"KC"
-  },
-  {
-    "Value":4.0,
-    "Industry Rank":45,
-    "FFA Rank":43,
-    "Diff":2,
-    "Player":"Ben Sinnott",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"WAS"
   },
   {
     "Value":4.0,
