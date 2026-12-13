@@ -31,9 +31,9 @@
   },
   {
     "Value":56.0,
-    "Industry Rank":5,
+    "Industry Rank":6,
     "FFA Rank":8,
-    "Diff":-3,
+    "Diff":-2,
     "Player":"James Cook",
     "Rookie":"",
     "Pos":"RB",
@@ -81,9 +81,9 @@
   },
   {
     "Value":42.0,
-    "Industry Rank":6,
+    "Industry Rank":5,
     "FFA Rank":11,
-    "Diff":-5,
+    "Diff":-6,
     "Player":"Bucky Irving",
     "Rookie":"",
     "Pos":"RB",
@@ -111,9 +111,9 @@
   },
   {
     "Value":34.0,
-    "Industry Rank":26,
+    "Industry Rank":25,
     "FFA Rank":31,
-    "Diff":-5,
+    "Diff":-6,
     "Player":"Denzel Boston",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -171,22 +171,22 @@
   },
   {
     "Value":20.0,
-    "Industry Rank":12,
-    "FFA Rank":44,
-    "Diff":-32,
-    "Player":"Parker Washington",
-    "Rookie":"",
-    "Pos":"WR",
-    "Team":"JAX"
-  },
-  {
-    "Value":20.0,
     "Industry Rank":11,
     "FFA Rank":23,
     "Diff":-12,
     "Player":"Bhayshul Tuten",
     "Rookie":"",
     "Pos":"RB",
+    "Team":"JAX"
+  },
+  {
+    "Value":20.0,
+    "Industry Rank":12,
+    "FFA Rank":44,
+    "Diff":-32,
+    "Player":"Parker Washington",
+    "Rookie":"",
+    "Pos":"WR",
     "Team":"JAX"
   },
   {
@@ -230,6 +230,16 @@
     "Team":"Louisville"
   },
   {
+    "Value":15.0,
+    "Industry Rank":50,
+    "FFA Rank":55,
+    "Diff":-5,
+    "Player":"Chris Bell",
+    "Rookie":"Rookie",
+    "Pos":"WR",
+    "Team":"Louisville"
+  },
+  {
     "Value":14.0,
     "Industry Rank":22,
     "FFA Rank":29,
@@ -261,9 +271,9 @@
   },
   {
     "Value":12.0,
-    "Industry Rank":39,
+    "Industry Rank":38,
     "FFA Rank":69,
-    "Diff":-30,
+    "Diff":-31,
     "Player":"Malachi Fields",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -301,9 +311,9 @@
   },
   {
     "Value":11.0,
-    "Industry Rank":15,
+    "Industry Rank":14,
     "FFA Rank":32,
-    "Diff":-17,
+    "Diff":-18,
     "Player":"Blake Corum",
     "Rookie":"",
     "Pos":"RB",
@@ -341,9 +351,9 @@
   },
   {
     "Value":10.0,
-    "Industry Rank":19,
+    "Industry Rank":20,
     "FFA Rank":34,
-    "Diff":-15,
+    "Diff":-14,
     "Player":"D'Andre Swift",
     "Rookie":"",
     "Pos":"RB",
@@ -401,9 +411,9 @@
   },
   {
     "Value":8.0,
-    "Industry Rank":20,
+    "Industry Rank":19,
     "FFA Rank":43,
-    "Diff":-23,
+    "Diff":-24,
     "Player":"Emmett Johnson",
     "Rookie":"Rookie",
     "Pos":"RB",
@@ -431,9 +441,9 @@
   },
   {
     "Value":7.0,
-    "Industry Rank":33,
+    "Industry Rank":34,
     "FFA Rank":46,
-    "Diff":-13,
+    "Diff":-12,
     "Player":"Tony Pollard",
     "Rookie":"",
     "Pos":"RB",
@@ -511,9 +521,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":38,
+    "Industry Rank":39,
     "FFA Rank":62,
-    "Diff":-24,
+    "Diff":-23,
     "Player":"Jacory Croskey-Merritt",
     "Rookie":"",
     "Pos":"RB",
@@ -591,19 +601,19 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":27,
-    "FFA Rank":29,
-    "Diff":-2,
-    "Player":"Kirk Cousins",
+    "Industry Rank":32,
+    "FFA Rank":35,
+    "Diff":-3,
+    "Player":"Michael Penix Jr.",
     "Rookie":"",
     "Pos":"QB",
     "Team":"ATL"
   },
   {
     "Value":4.0,
-    "Industry Rank":28,
+    "Industry Rank":27,
     "FFA Rank":31,
-    "Diff":-3,
+    "Diff":-4,
     "Player":"Matthew Stafford",
     "Rookie":"",
     "Pos":"QB",
@@ -661,29 +671,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":32,
-    "FFA Rank":40,
-    "Diff":-8,
-    "Player":"Mike Gesicki",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"CIN"
-  },
-  {
-    "Value":4.0,
-    "Industry Rank":35,
-    "FFA Rank":37,
-    "Diff":-2,
-    "Player":"Greg Dulcich",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"MIA"
-  },
-  {
-    "Value":4.0,
-    "Industry Rank":34,
+    "Industry Rank":33,
     "FFA Rank":36,
-    "Diff":-2,
+    "Diff":-3,
     "Player":"Dalton Schultz",
     "Rookie":"",
     "Pos":"TE",
@@ -691,13 +681,13 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":32,
-    "FFA Rank":35,
-    "Diff":-3,
-    "Player":"Michael Penix Jr.",
+    "Industry Rank":34,
+    "FFA Rank":40,
+    "Diff":-6,
+    "Player":"Mike Gesicki",
     "Rookie":"",
-    "Pos":"QB",
-    "Team":"ATL"
+    "Pos":"TE",
+    "Team":"CIN"
   },
   {
     "Value":3.0,
@@ -718,16 +708,6 @@
     "Rookie":"Rookie",
     "Pos":"QB",
     "Team":"Penn State"
-  },
-  {
-    "Value":3.0,
-    "Industry Rank":35,
-    "FFA Rank":41,
-    "Diff":-6,
-    "Player":"Geno Smith",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"NYJ"
   },
   {
     "Value":3.0,
@@ -771,6 +751,16 @@
   },
   {
     "Value":3.0,
+    "Industry Rank":35,
+    "FFA Rank":41,
+    "Diff":-6,
+    "Player":"Geno Smith",
+    "Rookie":"",
+    "Pos":"QB",
+    "Team":"NYJ"
+  },
+  {
+    "Value":3.0,
     "Industry Rank":43,
     "FFA Rank":47,
     "Diff":-4,
@@ -811,9 +801,9 @@
   },
   {
     "Value":2.0,
-    "Industry Rank":42,
+    "Industry Rank":41,
     "FFA Rank":63,
-    "Diff":-21,
+    "Diff":-22,
     "Player":"Tyler Higbee",
     "Rookie":"",
     "Pos":"TE",

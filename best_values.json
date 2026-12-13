@@ -81,9 +81,9 @@
   },
   {
     "Value":63.0,
-    "Industry Rank":19,
+    "Industry Rank":20,
     "FFA Rank":11,
-    "Diff":8,
+    "Diff":9,
     "Player":"Nico Collins",
     "Rookie":"",
     "Pos":"WR",
@@ -91,9 +91,9 @@
   },
   {
     "Value":62.0,
-    "Industry Rank":25,
+    "Industry Rank":26,
     "FFA Rank":12,
-    "Diff":13,
+    "Diff":14,
     "Player":"Emeka Egbuka",
     "Rookie":"",
     "Pos":"WR",
@@ -121,23 +121,13 @@
   },
   {
     "Value":57.0,
-    "Industry Rank":20,
+    "Industry Rank":19,
     "FFA Rank":14,
-    "Diff":6,
+    "Diff":5,
     "Player":"Garrett Wilson",
     "Rookie":"",
     "Pos":"WR",
     "Team":"NYJ"
-  },
-  {
-    "Value":54.0,
-    "Industry Rank":50,
-    "FFA Rank":15,
-    "Diff":35,
-    "Player":"Brian Thomas Jr.",
-    "Rookie":"",
-    "Pos":"WR",
-    "Team":"JAX"
   },
   {
     "Value":53.0,
@@ -191,9 +181,9 @@
   },
   {
     "Value":43.0,
-    "Industry Rank":34,
+    "Industry Rank":33,
     "FFA Rank":10,
-    "Diff":24,
+    "Diff":23,
     "Player":"TreVeyon Henderson",
     "Rookie":"",
     "Pos":"RB",
@@ -271,9 +261,9 @@
   },
   {
     "Value":33.0,
-    "Industry Rank":46,
+    "Industry Rank":45,
     "FFA Rank":33,
-    "Diff":13,
+    "Diff":12,
     "Player":"Alec Pierce",
     "Rookie":"",
     "Pos":"WR",
@@ -281,23 +271,13 @@
   },
   {
     "Value":31.0,
-    "Industry Rank":24,
+    "Industry Rank":23,
     "FFA Rank":15,
-    "Diff":9,
+    "Diff":8,
     "Player":"Cam Skattebo",
     "Rookie":"",
     "Pos":"RB",
     "Team":"NYG"
-  },
-  {
-    "Value":30.0,
-    "Industry Rank":23,
-    "FFA Rank":17,
-    "Diff":6,
-    "Player":"Chase Brown",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"CIN"
   },
   {
     "Value":30.0,
@@ -310,10 +290,20 @@
     "Team":"GB"
   },
   {
+    "Value":30.0,
+    "Industry Rank":24,
+    "FFA Rank":17,
+    "Diff":7,
+    "Player":"Chase Brown",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"CIN"
+  },
+  {
     "Value":29.0,
-    "Industry Rank":28,
+    "Industry Rank":29,
     "FFA Rank":18,
-    "Diff":10,
+    "Diff":11,
     "Player":"Saquon Barkley",
     "Rookie":"",
     "Pos":"RB",
@@ -351,9 +341,9 @@
   },
   {
     "Value":25.0,
-    "Industry Rank":39,
+    "Industry Rank":38,
     "FFA Rank":20,
-    "Diff":19,
+    "Diff":18,
     "Player":"RJ Harvey",
     "Rookie":"",
     "Pos":"RB",
@@ -391,9 +381,9 @@
   },
   {
     "Value":22.0,
-    "Industry Rank":45,
+    "Industry Rank":46,
     "FFA Rank":42,
-    "Diff":3,
+    "Diff":4,
     "Player":"Davante Adams",
     "Rookie":"",
     "Pos":"WR",
@@ -411,9 +401,9 @@
   },
   {
     "Value":21.0,
-    "Industry Rank":20,
+    "Industry Rank":19,
     "FFA Rank":7,
-    "Diff":13,
+    "Diff":12,
     "Player":"Jalen Hurts",
     "Rookie":"",
     "Pos":"QB",
@@ -431,6 +421,16 @@
   },
   {
     "Value":19.0,
+    "Industry Rank":31,
+    "FFA Rank":24,
+    "Diff":7,
+    "Player":"Derrick Henry",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"BAL"
+  },
+  {
+    "Value":19.0,
     "Industry Rank":12,
     "FFA Rank":9,
     "Diff":3,
@@ -438,16 +438,6 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"ATL"
-  },
-  {
-    "Value":19.0,
-    "Industry Rank":32,
-    "FFA Rank":24,
-    "Diff":8,
-    "Player":"Derrick Henry",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"BAL"
   },
   {
     "Value":18.0,
@@ -471,9 +461,9 @@
   },
   {
     "Value":14.0,
-    "Industry Rank":19,
+    "Industry Rank":20,
     "FFA Rank":10,
-    "Diff":9,
+    "Diff":10,
     "Player":"Bo Nix",
     "Rookie":"",
     "Pos":"QB",
@@ -488,6 +478,16 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"LAC"
+  },
+  {
+    "Value":12.0,
+    "Industry Rank":32,
+    "FFA Rank":30,
+    "Diff":2,
+    "Player":"Rhamondre Stevenson",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"NE"
   },
   {
     "Value":11.0,
@@ -581,9 +581,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":33,
+    "Industry Rank":32,
     "FFA Rank":16,
-    "Diff":17,
+    "Diff":16,
     "Player":"Mark Andrews",
     "Rookie":"",
     "Pos":"TE",
@@ -602,12 +602,12 @@
   {
     "Value":6.0,
     "Industry Rank":30,
-    "FFA Rank":22,
-    "Diff":8,
-    "Player":"Max Klare",
-    "Rookie":"Rookie",
+    "FFA Rank":21,
+    "Diff":9,
+    "Player":"Gunnar Helm",
+    "Rookie":"",
     "Pos":"TE",
-    "Team":"Ohio State"
+    "Team":"TEN"
   },
   {
     "Value":6.0,
@@ -622,12 +622,12 @@
   {
     "Value":6.0,
     "Industry Rank":29,
-    "FFA Rank":21,
-    "Diff":8,
-    "Player":"Gunnar Helm",
-    "Rookie":"",
+    "FFA Rank":22,
+    "Diff":7,
+    "Player":"Max Klare",
+    "Rookie":"Rookie",
     "Pos":"TE",
-    "Team":"TEN"
+    "Team":"Ohio State"
   },
   {
     "Value":6.0,
@@ -651,13 +651,13 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":36,
-    "FFA Rank":28,
-    "Diff":8,
-    "Player":"Cade Otton",
+    "Industry Rank":37,
+    "FFA Rank":31,
+    "Diff":6,
+    "Player":"Elijah Arroyo",
     "Rookie":"",
     "Pos":"TE",
-    "Team":"TB"
+    "Team":"SEA"
   },
   {
     "Value":5.0,
@@ -681,13 +681,23 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":37,
-    "FFA Rank":31,
-    "Diff":6,
-    "Player":"Elijah Arroyo",
+    "Industry Rank":35,
+    "FFA Rank":28,
+    "Diff":7,
+    "Player":"Cade Otton",
     "Rookie":"",
     "Pos":"TE",
-    "Team":"SEA"
+    "Team":"TB"
+  },
+  {
+    "Value":4.0,
+    "Industry Rank":30,
+    "FFA Rank":26,
+    "Diff":4,
+    "Player":"Anthony Richardson",
+    "Rookie":"",
+    "Pos":"QB",
+    "Team":"IND"
   },
   {
     "Value":4.0,
@@ -698,6 +708,16 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"KC"
+  },
+  {
+    "Value":4.0,
+    "Industry Rank":45,
+    "FFA Rank":43,
+    "Diff":2,
+    "Player":"Ben Sinnott",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"WAS"
   },
   {
     "Value":4.0,
@@ -738,15 +758,5 @@
     "Rookie":"",
     "Pos":"QB",
     "Team":"SEA"
-  },
-  {
-    "Value":4.0,
-    "Industry Rank":30,
-    "FFA Rank":26,
-    "Diff":4,
-    "Player":"Anthony Richardson",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"IND"
   }
 ]
