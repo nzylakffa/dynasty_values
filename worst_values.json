@@ -61,9 +61,9 @@
   },
   {
     "Value":45.0,
-    "Industry Rank":9,
+    "Industry Rank":8,
     "FFA Rank":23,
-    "Diff":-14,
+    "Diff":-15,
     "Player":"Carnell Tate",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -111,9 +111,9 @@
   },
   {
     "Value":34.0,
-    "Industry Rank":25,
+    "Industry Rank":26,
     "FFA Rank":31,
-    "Diff":-6,
+    "Diff":-5,
     "Player":"Denzel Boston",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -131,9 +131,9 @@
   },
   {
     "Value":28.0,
-    "Industry Rank":12,
+    "Industry Rank":11,
     "FFA Rank":19,
-    "Diff":-7,
+    "Diff":-8,
     "Player":"Christian McCaffrey",
     "Rookie":"",
     "Pos":"RB",
@@ -151,9 +151,9 @@
   },
   {
     "Value":24.0,
-    "Industry Rank":29,
+    "Industry Rank":30,
     "FFA Rank":39,
-    "Diff":-10,
+    "Diff":-9,
     "Player":"Omar Cooper Jr.",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -161,9 +161,9 @@
   },
   {
     "Value":21.0,
-    "Industry Rank":8,
+    "Industry Rank":9,
     "FFA Rank":43,
-    "Diff":-35,
+    "Diff":-34,
     "Player":"Matthew Golden",
     "Rookie":"",
     "Pos":"WR",
@@ -171,9 +171,9 @@
   },
   {
     "Value":20.0,
-    "Industry Rank":11,
+    "Industry Rank":12,
     "FFA Rank":23,
-    "Diff":-12,
+    "Diff":-11,
     "Player":"Bhayshul Tuten",
     "Rookie":"",
     "Pos":"RB",
@@ -201,6 +201,16 @@
   },
   {
     "Value":17.0,
+    "Industry Rank":23,
+    "FFA Rank":25,
+    "Diff":-2,
+    "Player":"Jadarian Price",
+    "Rookie":"Rookie",
+    "Pos":"RB",
+    "Team":"Notre Dame"
+  },
+  {
+    "Value":17.0,
     "Industry Rank":3,
     "FFA Rank":9,
     "Diff":-6,
@@ -211,9 +221,9 @@
   },
   {
     "Value":16.0,
-    "Industry Rank":8,
+    "Industry Rank":9,
     "FFA Rank":26,
-    "Diff":-18,
+    "Diff":-17,
     "Player":"Jonah Coleman",
     "Rookie":"Rookie",
     "Pos":"RB",
@@ -241,9 +251,9 @@
   },
   {
     "Value":14.0,
-    "Industry Rank":22,
+    "Industry Rank":21,
     "FFA Rank":29,
-    "Diff":-7,
+    "Diff":-8,
     "Player":"Zach Charbonnet",
     "Rookie":"",
     "Pos":"RB",
@@ -251,9 +261,9 @@
   },
   {
     "Value":13.0,
-    "Industry Rank":42,
+    "Industry Rank":43,
     "FFA Rank":61,
-    "Diff":-19,
+    "Diff":-18,
     "Player":"Mike Evans",
     "Rookie":"",
     "Pos":"WR",
@@ -271,9 +281,9 @@
   },
   {
     "Value":12.0,
-    "Industry Rank":38,
+    "Industry Rank":37,
     "FFA Rank":69,
-    "Diff":-31,
+    "Diff":-32,
     "Player":"Malachi Fields",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -361,9 +371,9 @@
   },
   {
     "Value":10.0,
-    "Industry Rank":26,
+    "Industry Rank":27,
     "FFA Rank":35,
-    "Diff":-9,
+    "Diff":-8,
     "Player":"Jaylen Warren",
     "Rookie":"",
     "Pos":"RB",
@@ -401,9 +411,9 @@
   },
   {
     "Value":9.0,
-    "Industry Rank":37,
+    "Industry Rank":38,
     "FFA Rank":79,
-    "Diff":-42,
+    "Diff":-41,
     "Player":"Germie Bernard",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -541,9 +551,9 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":27,
+    "Industry Rank":26,
     "FFA Rank":67,
-    "Diff":-40,
+    "Diff":-41,
     "Player":"Braelon Allen",
     "Rookie":"",
     "Pos":"RB",
@@ -561,16 +571,6 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":27,
-    "FFA Rank":29,
-    "Diff":-2,
-    "Player":"Hunter Henry",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"NE"
-  },
-  {
-    "Value":5.0,
     "Industry Rank":22,
     "FFA Rank":24,
     "Diff":-2,
@@ -578,16 +578,6 @@
     "Rookie":"",
     "Pos":"QB",
     "Team":"MIN"
-  },
-  {
-    "Value":5.0,
-    "Industry Rank":23,
-    "FFA Rank":26,
-    "Diff":-3,
-    "Player":"Pat Freiermuth",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"PIT"
   },
   {
     "Value":5.0,
@@ -600,20 +590,30 @@
     "Team":"MIN"
   },
   {
+    "Value":5.0,
+    "Industry Rank":24,
+    "FFA Rank":26,
+    "Diff":-2,
+    "Player":"Pat Freiermuth",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"PIT"
+  },
+  {
     "Value":4.0,
-    "Industry Rank":32,
-    "FFA Rank":35,
-    "Diff":-3,
-    "Player":"Michael Penix Jr.",
+    "Industry Rank":27,
+    "FFA Rank":29,
+    "Diff":-2,
+    "Player":"Kirk Cousins",
     "Rookie":"",
     "Pos":"QB",
     "Team":"ATL"
   },
   {
     "Value":4.0,
-    "Industry Rank":27,
+    "Industry Rank":28,
     "FFA Rank":31,
-    "Diff":-4,
+    "Diff":-3,
     "Player":"Matthew Stafford",
     "Rookie":"",
     "Pos":"QB",
@@ -631,9 +631,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":23,
+    "Industry Rank":24,
     "FFA Rank":37,
-    "Diff":-14,
+    "Diff":-13,
     "Player":"Ty Simpson",
     "Rookie":"Rookie",
     "Pos":"QB",
@@ -641,9 +641,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":35,
+    "Industry Rank":36,
     "FFA Rank":92,
-    "Diff":-57,
+    "Diff":-56,
     "Player":"Kaelon Black",
     "Rookie":"Rookie",
     "Pos":"RB",
@@ -661,16 +661,6 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":28,
-    "FFA Rank":38,
-    "Diff":-10,
-    "Player":"Darnell Washington",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"PIT"
-  },
-  {
-    "Value":4.0,
     "Industry Rank":33,
     "FFA Rank":36,
     "Diff":-3,
@@ -681,6 +671,16 @@
   },
   {
     "Value":4.0,
+    "Industry Rank":30,
+    "FFA Rank":38,
+    "Diff":-8,
+    "Player":"Darnell Washington",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"PIT"
+  },
+  {
+    "Value":4.0,
     "Industry Rank":34,
     "FFA Rank":40,
     "Diff":-6,
@@ -688,6 +688,16 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"CIN"
+  },
+  {
+    "Value":4.0,
+    "Industry Rank":32,
+    "FFA Rank":35,
+    "Diff":-3,
+    "Player":"Michael Penix Jr.",
+    "Rookie":"",
+    "Pos":"QB",
+    "Team":"ATL"
   },
   {
     "Value":3.0,
@@ -711,9 +721,19 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":20,
+    "Industry Rank":35,
+    "FFA Rank":41,
+    "Diff":-6,
+    "Player":"Geno Smith",
+    "Rookie":"",
+    "Pos":"QB",
+    "Team":"NYJ"
+  },
+  {
+    "Value":3.0,
+    "Industry Rank":19,
     "FFA Rank":46,
-    "Diff":-26,
+    "Diff":-27,
     "Player":"Travis Kelce",
     "Rookie":"",
     "Pos":"TE",
@@ -748,16 +768,6 @@
     "Rookie":"",
     "Pos":"QB",
     "Team":"PIT"
-  },
-  {
-    "Value":3.0,
-    "Industry Rank":35,
-    "FFA Rank":41,
-    "Diff":-6,
-    "Player":"Geno Smith",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"NYJ"
   },
   {
     "Value":3.0,
@@ -801,6 +811,16 @@
   },
   {
     "Value":2.0,
+    "Industry Rank":42,
+    "FFA Rank":82,
+    "Diff":-40,
+    "Player":"Oscar Delp",
+    "Rookie":"Rookie",
+    "Pos":"TE",
+    "Team":""
+  },
+  {
+    "Value":2.0,
     "Industry Rank":41,
     "FFA Rank":63,
     "Diff":-22,
@@ -811,19 +831,9 @@
   },
   {
     "Value":2.0,
-    "Industry Rank":40,
-    "FFA Rank":82,
-    "Diff":-42,
-    "Player":"Oscar Delp",
-    "Rookie":"Rookie",
-    "Pos":"TE",
-    "Team":""
-  },
-  {
-    "Value":2.0,
-    "Industry Rank":38,
+    "Industry Rank":39,
     "FFA Rank":61,
-    "Diff":-23,
+    "Diff":-22,
     "Player":"Cole Kmet",
     "Rookie":"",
     "Pos":"TE",
