@@ -71,23 +71,13 @@
   },
   {
     "Value":44.0,
-    "Industry Rank":17,
+    "Industry Rank":18,
     "FFA Rank":24,
-    "Diff":-7,
+    "Diff":-6,
     "Player":"Tee Higgins",
     "Rookie":"",
     "Pos":"WR",
     "Team":"CIN"
-  },
-  {
-    "Value":42.0,
-    "Industry Rank":9,
-    "FFA Rank":11,
-    "Diff":-2,
-    "Player":"Bucky Irving",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"TB"
   },
   {
     "Value":38.0,
@@ -101,9 +91,9 @@
   },
   {
     "Value":37.0,
-    "Industry Rank":22,
+    "Industry Rank":21,
     "FFA Rank":28,
-    "Diff":-6,
+    "Diff":-7,
     "Player":"KC Concepcion",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -111,9 +101,9 @@
   },
   {
     "Value":34.0,
-    "Industry Rank":26,
+    "Industry Rank":27,
     "FFA Rank":31,
-    "Diff":-5,
+    "Diff":-4,
     "Player":"Denzel Boston",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -131,9 +121,9 @@
   },
   {
     "Value":28.0,
-    "Industry Rank":11,
+    "Industry Rank":10,
     "FFA Rank":19,
-    "Diff":-8,
+    "Diff":-9,
     "Player":"Christian McCaffrey",
     "Rookie":"",
     "Pos":"RB",
@@ -160,6 +150,16 @@
     "Team":"Indiana"
   },
   {
+    "Value":23.0,
+    "Industry Rank":38,
+    "FFA Rank":40,
+    "Diff":-2,
+    "Player":"D.J. Moore",
+    "Rookie":"",
+    "Pos":"WR",
+    "Team":"BUF"
+  },
+  {
     "Value":21.0,
     "Industry Rank":9,
     "FFA Rank":43,
@@ -181,9 +181,9 @@
   },
   {
     "Value":20.0,
-    "Industry Rank":12,
+    "Industry Rank":11,
     "FFA Rank":23,
-    "Diff":-11,
+    "Diff":-12,
     "Player":"Bhayshul Tuten",
     "Rookie":"",
     "Pos":"RB",
@@ -211,9 +211,9 @@
   },
   {
     "Value":16.0,
-    "Industry Rank":10,
+    "Industry Rank":9,
     "FFA Rank":26,
-    "Diff":-16,
+    "Diff":-17,
     "Player":"Jonah Coleman",
     "Rookie":"Rookie",
     "Pos":"RB",
@@ -221,9 +221,9 @@
   },
   {
     "Value":15.0,
-    "Industry Rank":48,
+    "Industry Rank":49,
     "FFA Rank":55,
-    "Diff":-7,
+    "Diff":-6,
     "Player":"Chris Rodriguez",
     "Rookie":"",
     "Pos":"WR",
@@ -251,9 +251,9 @@
   },
   {
     "Value":13.0,
-    "Industry Rank":31,
+    "Industry Rank":32,
     "FFA Rank":65,
-    "Diff":-34,
+    "Diff":-33,
     "Player":"Jalen Coker",
     "Rookie":"",
     "Pos":"WR",
@@ -271,9 +271,9 @@
   },
   {
     "Value":12.0,
-    "Industry Rank":47,
+    "Industry Rank":46,
     "FFA Rank":67,
-    "Diff":-20,
+    "Diff":-21,
     "Player":"Adonai Mitchell",
     "Rookie":"",
     "Pos":"WR",
@@ -311,6 +311,16 @@
   },
   {
     "Value":10.0,
+    "Industry Rank":12,
+    "FFA Rank":14,
+    "Diff":-2,
+    "Player":"Fernando Mendoza",
+    "Rookie":"Rookie",
+    "Pos":"QB",
+    "Team":"Indiana"
+  },
+  {
+    "Value":10.0,
     "Industry Rank":6,
     "FFA Rank":13,
     "Diff":-7,
@@ -322,18 +332,8 @@
   {
     "Value":10.0,
     "Industry Rank":12,
-    "FFA Rank":14,
-    "Diff":-2,
-    "Player":"Fernando Mendoza",
-    "Rookie":"Rookie",
-    "Pos":"QB",
-    "Team":"Indiana"
-  },
-  {
-    "Value":10.0,
-    "Industry Rank":13,
     "FFA Rank":36,
-    "Diff":-23,
+    "Diff":-24,
     "Player":"Chuba Hubbard",
     "Rookie":"",
     "Pos":"RB",
@@ -371,23 +371,13 @@
   },
   {
     "Value":9.0,
-    "Industry Rank":32,
+    "Industry Rank":31,
     "FFA Rank":80,
-    "Diff":-48,
+    "Diff":-49,
     "Player":"Antonio Williams",
     "Rookie":"Rookie",
     "Pos":"WR",
     "Team":"UDFA"
-  },
-  {
-    "Value":9.0,
-    "Industry Rank":43,
-    "FFA Rank":78,
-    "Diff":-35,
-    "Player":"Pat Bryant",
-    "Rookie":"",
-    "Pos":"WR",
-    "Team":"DEN"
   },
   {
     "Value":9.0,
@@ -398,6 +388,16 @@
     "Rookie":"Rookie",
     "Pos":"WR",
     "Team":"Alabama"
+  },
+  {
+    "Value":9.0,
+    "Industry Rank":43,
+    "FFA Rank":78,
+    "Diff":-35,
+    "Player":"Pat Bryant",
+    "Rookie":"",
+    "Pos":"WR",
+    "Team":"DEN"
   },
   {
     "Value":8.0,
@@ -411,16 +411,6 @@
   },
   {
     "Value":8.0,
-    "Industry Rank":8,
-    "FFA Rank":15,
-    "Diff":-7,
-    "Player":"Jordan Love",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"GB"
-  },
-  {
-    "Value":8.0,
     "Industry Rank":14,
     "FFA Rank":16,
     "Diff":-2,
@@ -430,14 +420,24 @@
     "Team":"TEN"
   },
   {
-    "Value":7.0,
-    "Industry Rank":15,
-    "FFA Rank":17,
-    "Diff":-2,
-    "Player":"Dak Prescott",
+    "Value":8.0,
+    "Industry Rank":9,
+    "FFA Rank":15,
+    "Diff":-6,
+    "Player":"Jordan Love",
     "Rookie":"",
     "Pos":"QB",
-    "Team":"DAL"
+    "Team":"GB"
+  },
+  {
+    "Value":7.0,
+    "Industry Rank":33,
+    "FFA Rank":46,
+    "Diff":-13,
+    "Player":"Tony Pollard",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"TEN"
   },
   {
     "Value":7.0,
@@ -451,6 +451,16 @@
   },
   {
     "Value":7.0,
+    "Industry Rank":47,
+    "FFA Rank":50,
+    "Diff":-3,
+    "Player":"Sean Tucker",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"TB"
+  },
+  {
+    "Value":7.0,
     "Industry Rank":46,
     "FFA Rank":51,
     "Diff":-5,
@@ -458,16 +468,6 @@
     "Rookie":"",
     "Pos":"RB",
     "Team":"MIN"
-  },
-  {
-    "Value":7.0,
-    "Industry Rank":34,
-    "FFA Rank":46,
-    "Diff":-12,
-    "Player":"Tony Pollard",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"TEN"
   },
   {
     "Value":6.0,
@@ -491,9 +491,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":14,
+    "Industry Rank":15,
     "FFA Rank":19,
-    "Diff":-5,
+    "Diff":-4,
     "Player":"Brenton Strange",
     "Rookie":"",
     "Pos":"TE",
@@ -551,13 +551,13 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":24,
-    "FFA Rank":26,
+    "Industry Rank":22,
+    "FFA Rank":24,
     "Diff":-2,
-    "Player":"Pat Freiermuth",
+    "Player":"J.J. McCarthy",
     "Rookie":"",
-    "Pos":"TE",
-    "Team":"PIT"
+    "Pos":"QB",
+    "Team":"MIN"
   },
   {
     "Value":5.0,
@@ -581,9 +581,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":16,
+    "Industry Rank":15,
     "FFA Rank":28,
-    "Diff":-12,
+    "Diff":-13,
     "Player":"Bryce Young",
     "Rookie":"",
     "Pos":"QB",
@@ -621,9 +621,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":27,
+    "Industry Rank":28,
     "FFA Rank":38,
-    "Diff":-11,
+    "Diff":-10,
     "Player":"Darnell Washington",
     "Rookie":"",
     "Pos":"TE",
@@ -638,16 +638,6 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"CIN"
-  },
-  {
-    "Value":4.0,
-    "Industry Rank":34,
-    "FFA Rank":36,
-    "Diff":-2,
-    "Player":"Dalton Schultz",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"HOU"
   },
   {
     "Value":4.0,
@@ -711,9 +701,9 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":43,
+    "Industry Rank":42,
     "FFA Rank":57,
-    "Diff":-14,
+    "Diff":-15,
     "Player":"Spencer Rattler",
     "Rookie":"",
     "Pos":"QB",
@@ -751,9 +741,9 @@
   },
   {
     "Value":2.0,
-    "Industry Rank":38,
+    "Industry Rank":37,
     "FFA Rank":73,
-    "Diff":-35,
+    "Diff":-36,
     "Player":"Drew Lock",
     "Rookie":"",
     "Pos":"QB",
@@ -791,9 +781,9 @@
   },
   {
     "Value":2.0,
-    "Industry Rank":39,
+    "Industry Rank":40,
     "FFA Rank":61,
-    "Diff":-22,
+    "Diff":-21,
     "Player":"Cole Kmet",
     "Rookie":"",
     "Pos":"TE",
