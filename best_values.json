@@ -91,9 +91,9 @@
   },
   {
     "Value":62.0,
-    "Industry Rank":26,
+    "Industry Rank":27,
     "FFA Rank":12,
-    "Diff":14,
+    "Diff":15,
     "Player":"Emeka Egbuka",
     "Rookie":"",
     "Pos":"WR",
@@ -118,16 +118,6 @@
     "Rookie":"",
     "Pos":"WR",
     "Team":"NYJ"
-  },
-  {
-    "Value":54.0,
-    "Industry Rank":50,
-    "FFA Rank":15,
-    "Diff":35,
-    "Player":"Brian Thomas Jr.",
-    "Rookie":"",
-    "Pos":"WR",
-    "Team":"JAX"
   },
   {
     "Value":53.0,
@@ -161,9 +151,9 @@
   },
   {
     "Value":48.0,
-    "Industry Rank":18,
+    "Industry Rank":17,
     "FFA Rank":9,
-    "Diff":9,
+    "Diff":8,
     "Player":"Quinshon Judkins",
     "Rookie":"",
     "Pos":"RB",
@@ -191,9 +181,9 @@
   },
   {
     "Value":42.0,
-    "Industry Rank":17,
+    "Industry Rank":24,
     "FFA Rank":11,
-    "Diff":6,
+    "Diff":13,
     "Player":"Bucky Irving",
     "Rookie":"",
     "Pos":"RB",
@@ -211,9 +201,9 @@
   },
   {
     "Value":40.0,
-    "Industry Rank":49,
+    "Industry Rank":50,
     "FFA Rank":26,
-    "Diff":23,
+    "Diff":24,
     "Player":"A.J. Brown",
     "Rookie":"",
     "Pos":"WR",
@@ -251,9 +241,9 @@
   },
   {
     "Value":35.0,
-    "Industry Rank":42,
+    "Industry Rank":43,
     "FFA Rank":29,
-    "Diff":13,
+    "Diff":14,
     "Player":"Marvin Harrison Jr.",
     "Rookie":"",
     "Pos":"WR",
@@ -271,9 +261,9 @@
   },
   {
     "Value":33.0,
-    "Industry Rank":47,
+    "Industry Rank":46,
     "FFA Rank":33,
-    "Diff":14,
+    "Diff":13,
     "Player":"Alec Pierce",
     "Rookie":"",
     "Pos":"WR",
@@ -291,23 +281,23 @@
   },
   {
     "Value":30.0,
-    "Industry Rank":23,
-    "FFA Rank":17,
-    "Diff":6,
-    "Player":"Chase Brown",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"CIN"
-  },
-  {
-    "Value":30.0,
-    "Industry Rank":38,
+    "Industry Rank":37,
     "FFA Rank":16,
-    "Diff":22,
+    "Diff":21,
     "Player":"Josh Jacobs",
     "Rookie":"",
     "Pos":"RB",
     "Team":"GB"
+  },
+  {
+    "Value":30.0,
+    "Industry Rank":22,
+    "FFA Rank":17,
+    "Diff":5,
+    "Player":"Chase Brown",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"CIN"
   },
   {
     "Value":29.0,
@@ -331,9 +321,9 @@
   },
   {
     "Value":28.0,
-    "Industry Rank":8,
+    "Industry Rank":9,
     "FFA Rank":3,
-    "Diff":5,
+    "Diff":6,
     "Player":"Jayden Daniels",
     "Rookie":"",
     "Pos":"QB",
@@ -351,9 +341,9 @@
   },
   {
     "Value":25.0,
-    "Industry Rank":37,
+    "Industry Rank":36,
     "FFA Rank":20,
-    "Diff":17,
+    "Diff":16,
     "Player":"RJ Harvey",
     "Rookie":"",
     "Pos":"RB",
@@ -361,9 +351,9 @@
   },
   {
     "Value":25.0,
-    "Industry Rank":41,
+    "Industry Rank":40,
     "FFA Rank":38,
-    "Diff":3,
+    "Diff":2,
     "Player":"Jordan Addison",
     "Rookie":"",
     "Pos":"WR",
@@ -381,9 +371,9 @@
   },
   {
     "Value":22.0,
-    "Industry Rank":35,
+    "Industry Rank":38,
     "FFA Rank":22,
-    "Diff":13,
+    "Diff":16,
     "Player":"Travis Etienne",
     "Rookie":"",
     "Pos":"RB",
@@ -431,6 +421,16 @@
   },
   {
     "Value":19.0,
+    "Industry Rank":32,
+    "FFA Rank":24,
+    "Diff":8,
+    "Player":"Derrick Henry",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"BAL"
+  },
+  {
+    "Value":19.0,
     "Industry Rank":12,
     "FFA Rank":9,
     "Diff":3,
@@ -438,16 +438,6 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"ATL"
-  },
-  {
-    "Value":19.0,
-    "Industry Rank":31,
-    "FFA Rank":24,
-    "Diff":7,
-    "Player":"Derrick Henry",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"BAL"
   },
   {
     "Value":18.0,
@@ -471,16 +461,6 @@
   },
   {
     "Value":14.0,
-    "Industry Rank":19,
-    "FFA Rank":10,
-    "Diff":9,
-    "Player":"Bo Nix",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"DEN"
-  },
-  {
-    "Value":14.0,
     "Industry Rank":23,
     "FFA Rank":10,
     "Diff":13,
@@ -490,14 +470,14 @@
     "Team":"LAC"
   },
   {
-    "Value":12.0,
-    "Industry Rank":32,
-    "FFA Rank":30,
-    "Diff":2,
-    "Player":"Rhamondre Stevenson",
+    "Value":14.0,
+    "Industry Rank":19,
+    "FFA Rank":10,
+    "Diff":9,
+    "Player":"Bo Nix",
     "Rookie":"",
-    "Pos":"RB",
-    "Team":"NE"
+    "Pos":"QB",
+    "Team":"DEN"
   },
   {
     "Value":11.0,
@@ -531,9 +511,9 @@
   },
   {
     "Value":9.0,
-    "Industry Rank":43,
+    "Industry Rank":44,
     "FFA Rank":37,
-    "Diff":6,
+    "Diff":7,
     "Player":"Tyler Allgeier",
     "Rookie":"",
     "Pos":"RB",
@@ -541,9 +521,9 @@
   },
   {
     "Value":9.0,
-    "Industry Rank":44,
+    "Industry Rank":45,
     "FFA Rank":39,
-    "Diff":5,
+    "Diff":6,
     "Player":"Jonathon Brooks",
     "Rookie":"",
     "Pos":"RB",
@@ -691,9 +671,9 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":33,
+    "Industry Rank":32,
     "FFA Rank":28,
-    "Diff":5,
+    "Diff":4,
     "Player":"Cade Otton",
     "Rookie":"",
     "Pos":"TE",
