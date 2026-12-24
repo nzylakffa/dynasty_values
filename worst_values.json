@@ -21,9 +21,9 @@
   },
   {
     "Value":73.0,
-    "Industry Rank":6,
+    "Industry Rank":5,
     "FFA Rank":8,
-    "Diff":-2,
+    "Diff":-3,
     "Player":"Malik Nabers",
     "Rookie":"",
     "Pos":"WR",
@@ -51,9 +51,9 @@
   },
   {
     "Value":46.0,
-    "Industry Rank":12,
+    "Industry Rank":13,
     "FFA Rank":21,
-    "Diff":-9,
+    "Diff":-8,
     "Player":"Zay Flowers",
     "Rookie":"",
     "Pos":"WR",
@@ -150,16 +150,6 @@
     "Team":"Indiana"
   },
   {
-    "Value":23.0,
-    "Industry Rank":38,
-    "FFA Rank":40,
-    "Diff":-2,
-    "Player":"D.J. Moore",
-    "Rookie":"",
-    "Pos":"WR",
-    "Team":"BUF"
-  },
-  {
     "Value":21.0,
     "Industry Rank":9,
     "FFA Rank":43,
@@ -181,9 +171,9 @@
   },
   {
     "Value":20.0,
-    "Industry Rank":13,
+    "Industry Rank":12,
     "FFA Rank":44,
-    "Diff":-31,
+    "Diff":-32,
     "Player":"Parker Washington",
     "Rookie":"",
     "Pos":"WR",
@@ -221,9 +211,9 @@
   },
   {
     "Value":16.0,
-    "Industry Rank":9,
+    "Industry Rank":8,
     "FFA Rank":26,
-    "Diff":-17,
+    "Diff":-18,
     "Player":"Jonah Coleman",
     "Rookie":"Rookie",
     "Pos":"RB",
@@ -240,6 +230,16 @@
     "Team":"CHI"
   },
   {
+    "Value":15.0,
+    "Industry Rank":50,
+    "FFA Rank":55,
+    "Diff":-5,
+    "Player":"Chris Rodriguez",
+    "Rookie":"",
+    "Pos":"WR",
+    "Team":"Louisville"
+  },
+  {
     "Value":14.0,
     "Industry Rank":20,
     "FFA Rank":29,
@@ -251,9 +251,9 @@
   },
   {
     "Value":13.0,
-    "Industry Rank":46,
+    "Industry Rank":45,
     "FFA Rank":61,
-    "Diff":-15,
+    "Diff":-16,
     "Player":"Mike Evans",
     "Rookie":"",
     "Pos":"WR",
@@ -271,19 +271,9 @@
   },
   {
     "Value":12.0,
-    "Industry Rank":40,
-    "FFA Rank":69,
-    "Diff":-29,
-    "Player":"Malachi Fields",
-    "Rookie":"Rookie",
-    "Pos":"WR",
-    "Team":"Notre Dame"
-  },
-  {
-    "Value":12.0,
-    "Industry Rank":49,
+    "Industry Rank":50,
     "FFA Rank":67,
-    "Diff":-18,
+    "Diff":-17,
     "Player":"Adonai Mitchell",
     "Rookie":"",
     "Pos":"WR",
@@ -298,6 +288,16 @@
     "Rookie":"",
     "Pos":"WR",
     "Team":"BUF"
+  },
+  {
+    "Value":12.0,
+    "Industry Rank":41,
+    "FFA Rank":69,
+    "Diff":-28,
+    "Player":"Malachi Fields",
+    "Rookie":"Rookie",
+    "Pos":"WR",
+    "Team":"Notre Dame"
   },
   {
     "Value":11.0,
@@ -320,16 +320,6 @@
     "Team":"LAR"
   },
   {
-    "Value":11.0,
-    "Industry Rank":9,
-    "FFA Rank":11,
-    "Diff":-2,
-    "Player":"Patrick Mahomes",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"KC"
-  },
-  {
     "Value":10.0,
     "Industry Rank":6,
     "FFA Rank":13,
@@ -338,16 +328,6 @@
     "Rookie":"",
     "Pos":"QB",
     "Team":"JAX"
-  },
-  {
-    "Value":10.0,
-    "Industry Rank":11,
-    "FFA Rank":14,
-    "Diff":-3,
-    "Player":"Fernando Mendoza",
-    "Rookie":"Rookie",
-    "Pos":"QB",
-    "Team":"Indiana"
   },
   {
     "Value":10.0,
@@ -361,19 +341,19 @@
   },
   {
     "Value":10.0,
-    "Industry Rank":5,
-    "FFA Rank":12,
-    "Diff":-7,
-    "Player":"Isaiah Likely",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"NYG"
+    "Industry Rank":8,
+    "FFA Rank":14,
+    "Diff":-6,
+    "Player":"Fernando Mendoza",
+    "Rookie":"Rookie",
+    "Pos":"QB",
+    "Team":"Indiana"
   },
   {
     "Value":10.0,
-    "Industry Rank":17,
+    "Industry Rank":18,
     "FFA Rank":34,
-    "Diff":-17,
+    "Diff":-16,
     "Player":"D'Andre Swift",
     "Rookie":"",
     "Pos":"RB",
@@ -390,10 +370,20 @@
     "Team":"PIT"
   },
   {
+    "Value":10.0,
+    "Industry Rank":5,
+    "FFA Rank":12,
+    "Diff":-7,
+    "Player":"Isaiah Likely",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"NYG"
+  },
+  {
     "Value":9.0,
-    "Industry Rank":39,
+    "Industry Rank":38,
     "FFA Rank":78,
-    "Diff":-39,
+    "Diff":-40,
     "Player":"Pat Bryant",
     "Rookie":"",
     "Pos":"WR",
@@ -461,9 +451,9 @@
   },
   {
     "Value":7.0,
-    "Industry Rank":31,
+    "Industry Rank":30,
     "FFA Rank":46,
-    "Diff":-15,
+    "Diff":-16,
     "Player":"Tony Pollard",
     "Rookie":"",
     "Pos":"RB",
@@ -471,9 +461,9 @@
   },
   {
     "Value":7.0,
-    "Industry Rank":46,
+    "Industry Rank":45,
     "FFA Rank":53,
-    "Diff":-7,
+    "Diff":-8,
     "Player":"Seth McGowan",
     "Rookie":"Rookie",
     "Pos":"RB",
@@ -481,9 +471,9 @@
   },
   {
     "Value":7.0,
-    "Industry Rank":42,
+    "Industry Rank":41,
     "FFA Rank":50,
-    "Diff":-8,
+    "Diff":-9,
     "Player":"Sean Tucker",
     "Rookie":"",
     "Pos":"RB",
@@ -591,9 +581,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":15,
+    "Industry Rank":14,
     "FFA Rank":28,
-    "Diff":-13,
+    "Diff":-14,
     "Player":"Bryce Young",
     "Rookie":"",
     "Pos":"QB",
@@ -681,9 +671,9 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":26,
+    "Industry Rank":25,
     "FFA Rank":58,
-    "Diff":-32,
+    "Diff":-33,
     "Player":"Shedeur Sanders",
     "Rookie":"",
     "Pos":"QB",
@@ -691,9 +681,9 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":46,
+    "Industry Rank":47,
     "FFA Rank":50,
-    "Diff":-4,
+    "Diff":-3,
     "Player":"Mason Rudolph",
     "Rookie":"",
     "Pos":"QB",
@@ -701,9 +691,9 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":42,
+    "Industry Rank":41,
     "FFA Rank":57,
-    "Diff":-15,
+    "Diff":-16,
     "Player":"Spencer Rattler",
     "Rookie":"",
     "Pos":"QB",
@@ -721,9 +711,9 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":34,
+    "Industry Rank":33,
     "FFA Rank":62,
-    "Diff":-28,
+    "Diff":-29,
     "Player":"Carson Beck",
     "Rookie":"Rookie",
     "Pos":"QB",
@@ -751,23 +741,23 @@
   },
   {
     "Value":2.0,
-    "Industry Rank":47,
-    "FFA Rank":76,
-    "Diff":-29,
-    "Player":"Kyle McCord",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"PHI"
-  },
-  {
-    "Value":2.0,
-    "Industry Rank":48,
+    "Industry Rank":46,
     "FFA Rank":75,
-    "Diff":-27,
+    "Diff":-29,
     "Player":"Will Howard",
     "Rookie":"",
     "Pos":"QB",
     "Team":"PIT"
+  },
+  {
+    "Value":2.0,
+    "Industry Rank":48,
+    "FFA Rank":76,
+    "Diff":-28,
+    "Player":"Kyle McCord",
+    "Rookie":"",
+    "Pos":"QB",
+    "Team":"PHI"
   },
   {
     "Value":2.0,
@@ -781,9 +771,9 @@
   },
   {
     "Value":2.0,
-    "Industry Rank":40,
+    "Industry Rank":39,
     "FFA Rank":61,
-    "Diff":-21,
+    "Diff":-22,
     "Player":"Cole Kmet",
     "Rookie":"",
     "Pos":"TE",
