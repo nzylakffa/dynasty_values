@@ -31,9 +31,9 @@
   },
   {
     "Value":56.0,
-    "Industry Rank":4,
+    "Industry Rank":5,
     "FFA Rank":8,
-    "Diff":-4,
+    "Diff":-3,
     "Player":"James Cook",
     "Rookie":"",
     "Pos":"RB",
@@ -111,9 +111,9 @@
   },
   {
     "Value":33.0,
-    "Industry Rank":14,
+    "Industry Rank":15,
     "FFA Rank":32,
-    "Diff":-18,
+    "Diff":-17,
     "Player":"Christian Watson",
     "Rookie":"",
     "Pos":"WR",
@@ -181,9 +181,9 @@
   },
   {
     "Value":18.0,
-    "Industry Rank":33,
+    "Industry Rank":34,
     "FFA Rank":48,
-    "Diff":-15,
+    "Diff":-14,
     "Player":"Josh Downs",
     "Rookie":"",
     "Pos":"WR",
@@ -191,9 +191,9 @@
   },
   {
     "Value":17.0,
-    "Industry Rank":23,
+    "Industry Rank":22,
     "FFA Rank":25,
-    "Diff":-2,
+    "Diff":-3,
     "Player":"Jadarian Price",
     "Rookie":"Rookie",
     "Pos":"RB",
@@ -271,9 +271,9 @@
   },
   {
     "Value":12.0,
-    "Industry Rank":50,
+    "Industry Rank":49,
     "FFA Rank":67,
-    "Diff":-17,
+    "Diff":-18,
     "Player":"Adonai Mitchell",
     "Rookie":"",
     "Pos":"WR",
@@ -291,9 +291,9 @@
   },
   {
     "Value":12.0,
-    "Industry Rank":41,
+    "Industry Rank":42,
     "FFA Rank":69,
-    "Diff":-28,
+    "Diff":-27,
     "Player":"Malachi Fields",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -351,9 +351,9 @@
   },
   {
     "Value":10.0,
-    "Industry Rank":18,
+    "Industry Rank":17,
     "FFA Rank":34,
-    "Diff":-16,
+    "Diff":-17,
     "Player":"D'Andre Swift",
     "Rookie":"",
     "Pos":"RB",
@@ -381,9 +381,9 @@
   },
   {
     "Value":9.0,
-    "Industry Rank":38,
+    "Industry Rank":37,
     "FFA Rank":78,
-    "Diff":-40,
+    "Diff":-41,
     "Player":"Pat Bryant",
     "Rookie":"",
     "Pos":"WR",
@@ -401,9 +401,9 @@
   },
   {
     "Value":9.0,
-    "Industry Rank":42,
+    "Industry Rank":41,
     "FFA Rank":79,
-    "Diff":-37,
+    "Diff":-38,
     "Player":"Germie Bernard",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -451,9 +451,9 @@
   },
   {
     "Value":7.0,
-    "Industry Rank":30,
+    "Industry Rank":31,
     "FFA Rank":46,
-    "Diff":-16,
+    "Diff":-15,
     "Player":"Tony Pollard",
     "Rookie":"",
     "Pos":"RB",
@@ -501,9 +501,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":29,
+    "Industry Rank":30,
     "FFA Rank":59,
-    "Diff":-30,
+    "Diff":-29,
     "Player":"Ollie Gordon II",
     "Rookie":"",
     "Pos":"RB",
@@ -631,16 +631,6 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":28,
-    "FFA Rank":38,
-    "Diff":-10,
-    "Player":"Darnell Washington",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"PIT"
-  },
-  {
-    "Value":4.0,
     "Industry Rank":17,
     "FFA Rank":33,
     "Diff":-16,
@@ -648,6 +638,16 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"LVR"
+  },
+  {
+    "Value":4.0,
+    "Industry Rank":30,
+    "FFA Rank":38,
+    "Diff":-8,
+    "Player":"Darnell Washington",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"PIT"
   },
   {
     "Value":4.0,
@@ -681,9 +681,9 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":47,
+    "Industry Rank":48,
     "FFA Rank":50,
-    "Diff":-3,
+    "Diff":-2,
     "Player":"Mason Rudolph",
     "Rookie":"",
     "Pos":"QB",
@@ -731,13 +731,23 @@
   },
   {
     "Value":2.0,
-    "Industry Rank":38,
+    "Industry Rank":37,
     "FFA Rank":73,
-    "Diff":-35,
+    "Diff":-36,
     "Player":"Drew Lock",
     "Rookie":"",
     "Pos":"QB",
     "Team":""
+  },
+  {
+    "Value":2.0,
+    "Industry Rank":47,
+    "FFA Rank":76,
+    "Diff":-29,
+    "Player":"Kyle McCord",
+    "Rookie":"",
+    "Pos":"QB",
+    "Team":"PHI"
   },
   {
     "Value":2.0,
@@ -748,26 +758,6 @@
     "Rookie":"",
     "Pos":"QB",
     "Team":"PIT"
-  },
-  {
-    "Value":2.0,
-    "Industry Rank":48,
-    "FFA Rank":76,
-    "Diff":-28,
-    "Player":"Kyle McCord",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"PHI"
-  },
-  {
-    "Value":2.0,
-    "Industry Rank":43,
-    "FFA Rank":63,
-    "Diff":-20,
-    "Player":"Tyler Higbee",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"LAR"
   },
   {
     "Value":2.0,
@@ -788,5 +778,15 @@
     "Rookie":"Rookie",
     "Pos":"TE",
     "Team":""
+  },
+  {
+    "Value":2.0,
+    "Industry Rank":45,
+    "FFA Rank":63,
+    "Diff":-18,
+    "Player":"Tyler Higbee",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"LAR"
   }
 ]
