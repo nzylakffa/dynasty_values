@@ -81,9 +81,9 @@
   },
   {
     "Value":62.0,
-    "Industry Rank":27,
+    "Industry Rank":26,
     "FFA Rank":12,
-    "Diff":15,
+    "Diff":14,
     "Player":"Emeka Egbuka",
     "Rookie":"",
     "Pos":"WR",
@@ -350,14 +350,14 @@
     "Team":"NO"
   },
   {
-    "Value":22.0,
-    "Industry Rank":50,
-    "FFA Rank":42,
-    "Diff":8,
-    "Player":"Davante Adams",
+    "Value":21.0,
+    "Industry Rank":20,
+    "FFA Rank":7,
+    "Diff":13,
+    "Player":"Jalen Hurts",
     "Rookie":"",
-    "Pos":"WR",
-    "Team":"LAR"
+    "Pos":"QB",
+    "Team":"PHI"
   },
   {
     "Value":21.0,
@@ -368,16 +368,6 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"GB"
-  },
-  {
-    "Value":21.0,
-    "Industry Rank":20,
-    "FFA Rank":7,
-    "Diff":13,
-    "Player":"Jalen Hurts",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"PHI"
   },
   {
     "Value":20.0,
@@ -391,16 +381,6 @@
   },
   {
     "Value":19.0,
-    "Industry Rank":34,
-    "FFA Rank":24,
-    "Diff":10,
-    "Player":"Derrick Henry",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"BAL"
-  },
-  {
-    "Value":19.0,
     "Industry Rank":13,
     "FFA Rank":9,
     "Diff":4,
@@ -408,6 +388,16 @@
     "Rookie":"",
     "Pos":"TE",
     "Team":"ATL"
+  },
+  {
+    "Value":19.0,
+    "Industry Rank":34,
+    "FFA Rank":24,
+    "Diff":10,
+    "Player":"Derrick Henry",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"BAL"
   },
   {
     "Value":18.0,
@@ -521,9 +511,9 @@
   },
   {
     "Value":8.0,
-    "Industry Rank":18,
+    "Industry Rank":17,
     "FFA Rank":14,
-    "Diff":4,
+    "Diff":3,
     "Player":"Eli Stowers",
     "Rookie":"Rookie",
     "Pos":"TE",
@@ -561,9 +551,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":28,
+    "Industry Rank":29,
     "FFA Rank":18,
-    "Diff":10,
+    "Diff":11,
     "Player":"Juwan Johnson",
     "Rookie":"",
     "Pos":"TE",
@@ -641,9 +631,9 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":40,
+    "Industry Rank":39,
     "FFA Rank":31,
-    "Diff":9,
+    "Diff":8,
     "Player":"Elijah Arroyo",
     "Rookie":"",
     "Pos":"TE",
@@ -661,9 +651,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":43,
+    "Industry Rank":44,
     "FFA Rank":39,
-    "Diff":4,
+    "Diff":5,
     "Player":"Noah Gray",
     "Rookie":"",
     "Pos":"TE",

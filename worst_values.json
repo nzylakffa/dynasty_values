@@ -101,9 +101,9 @@
   },
   {
     "Value":34.0,
-    "Industry Rank":26,
+    "Industry Rank":27,
     "FFA Rank":31,
-    "Diff":-5,
+    "Diff":-4,
     "Player":"Denzel Boston",
     "Rookie":"Rookie",
     "Pos":"WR",
@@ -121,9 +121,9 @@
   },
   {
     "Value":28.0,
-    "Industry Rank":12,
+    "Industry Rank":11,
     "FFA Rank":19,
-    "Diff":-7,
+    "Diff":-8,
     "Player":"Christian McCaffrey",
     "Rookie":"",
     "Pos":"RB",
@@ -161,22 +161,22 @@
   },
   {
     "Value":20.0,
-    "Industry Rank":11,
-    "FFA Rank":23,
-    "Diff":-12,
-    "Player":"Bhayshul Tuten",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"JAX"
-  },
-  {
-    "Value":20.0,
     "Industry Rank":12,
     "FFA Rank":44,
     "Diff":-32,
     "Player":"Parker Washington",
     "Rookie":"",
     "Pos":"WR",
+    "Team":"JAX"
+  },
+  {
+    "Value":20.0,
+    "Industry Rank":12,
+    "FFA Rank":23,
+    "Diff":-11,
+    "Player":"Bhayshul Tuten",
+    "Rookie":"",
+    "Pos":"RB",
     "Team":"JAX"
   },
   {
@@ -218,6 +218,16 @@
     "Rookie":"Rookie",
     "Pos":"RB",
     "Team":"Washington"
+  },
+  {
+    "Value":15.0,
+    "Industry Rank":50,
+    "FFA Rank":56,
+    "Diff":-6,
+    "Player":"Ja'Kobi Lane",
+    "Rookie":"Rookie",
+    "Pos":"WR",
+    "Team":"USC"
   },
   {
     "Value":15.0,
@@ -451,9 +461,9 @@
   },
   {
     "Value":7.0,
-    "Industry Rank":31,
+    "Industry Rank":30,
     "FFA Rank":46,
-    "Diff":-15,
+    "Diff":-16,
     "Player":"Tony Pollard",
     "Rookie":"",
     "Pos":"RB",
@@ -501,9 +511,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":30,
+    "Industry Rank":31,
     "FFA Rank":59,
-    "Diff":-29,
+    "Diff":-28,
     "Player":"Ollie Gordon II",
     "Rookie":"",
     "Pos":"RB",
@@ -631,9 +641,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":17,
+    "Industry Rank":18,
     "FFA Rank":33,
-    "Diff":-16,
+    "Diff":-15,
     "Player":"Michael Mayer",
     "Rookie":"",
     "Pos":"TE",
@@ -711,9 +721,9 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":33,
+    "Industry Rank":34,
     "FFA Rank":62,
-    "Diff":-29,
+    "Diff":-28,
     "Player":"Carson Beck",
     "Rookie":"Rookie",
     "Pos":"QB",
@@ -761,9 +771,9 @@
   },
   {
     "Value":2.0,
-    "Industry Rank":39,
+    "Industry Rank":40,
     "FFA Rank":61,
-    "Diff":-22,
+    "Diff":-21,
     "Player":"Cole Kmet",
     "Rookie":"",
     "Pos":"TE",
@@ -771,9 +781,9 @@
   },
   {
     "Value":2.0,
-    "Industry Rank":42,
+    "Industry Rank":41,
     "FFA Rank":82,
-    "Diff":-40,
+    "Diff":-41,
     "Player":"Oscar Delp",
     "Rookie":"Rookie",
     "Pos":"TE",
