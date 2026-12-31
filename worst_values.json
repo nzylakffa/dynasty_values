@@ -51,9 +51,9 @@
   },
   {
     "Value":46.0,
-    "Industry Rank":13,
+    "Industry Rank":14,
     "FFA Rank":21,
-    "Diff":-8,
+    "Diff":-7,
     "Player":"Zay Flowers",
     "Rookie":"",
     "Pos":"WR",
@@ -138,6 +138,16 @@
     "Rookie":"",
     "Pos":"QB",
     "Team":"CHI"
+  },
+  {
+    "Value":27.0,
+    "Industry Rank":3,
+    "FFA Rank":5,
+    "Diff":-2,
+    "Player":"Harold Fannin",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"CLE"
   },
   {
     "Value":24.0,
@@ -341,9 +351,9 @@
   },
   {
     "Value":10.0,
-    "Industry Rank":17,
+    "Industry Rank":18,
     "FFA Rank":34,
-    "Diff":-17,
+    "Diff":-16,
     "Player":"D'Andre Swift",
     "Rookie":"",
     "Pos":"RB",
@@ -531,9 +541,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":38,
+    "Industry Rank":37,
     "FFA Rank":62,
-    "Diff":-24,
+    "Diff":-25,
     "Player":"Jacory Croskey-Merritt",
     "Rookie":"",
     "Pos":"RB",
@@ -772,22 +782,22 @@
   {
     "Value":2.0,
     "Industry Rank":41,
-    "FFA Rank":61,
-    "Diff":-20,
-    "Player":"Cole Kmet",
-    "Rookie":"",
-    "Pos":"TE",
-    "Team":"CHI"
-  },
-  {
-    "Value":2.0,
-    "Industry Rank":42,
     "FFA Rank":82,
-    "Diff":-40,
+    "Diff":-41,
     "Player":"Oscar Delp",
     "Rookie":"Rookie",
     "Pos":"TE",
     "Team":""
+  },
+  {
+    "Value":2.0,
+    "Industry Rank":42,
+    "FFA Rank":61,
+    "Diff":-19,
+    "Player":"Cole Kmet",
+    "Rookie":"",
+    "Pos":"TE",
+    "Team":"CHI"
   },
   {
     "Value":2.0,

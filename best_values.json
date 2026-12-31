@@ -30,16 +30,6 @@
     "Team":"ATL"
   },
   {
-    "Value":77.0,
-    "Industry Rank":5,
-    "FFA Rank":3,
-    "Diff":2,
-    "Player":"Ashton Jeanty",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"LVR"
-  },
-  {
     "Value":70.0,
     "Industry Rank":7,
     "FFA Rank":5,
@@ -141,9 +131,9 @@
   },
   {
     "Value":48.0,
-    "Industry Rank":18,
+    "Industry Rank":17,
     "FFA Rank":9,
-    "Diff":9,
+    "Diff":8,
     "Player":"Quinshon Judkins",
     "Rookie":"",
     "Pos":"RB",
@@ -351,9 +341,9 @@
   },
   {
     "Value":24.0,
-    "Industry Rank":17,
+    "Industry Rank":16,
     "FFA Rank":6,
-    "Diff":11,
+    "Diff":10,
     "Player":"Justin Herbert",
     "Rookie":"",
     "Pos":"QB",
@@ -361,9 +351,9 @@
   },
   {
     "Value":22.0,
-    "Industry Rank":39,
+    "Industry Rank":38,
     "FFA Rank":22,
-    "Diff":17,
+    "Diff":16,
     "Player":"Travis Etienne",
     "Rookie":"",
     "Pos":"RB",
@@ -391,9 +381,9 @@
   },
   {
     "Value":19.0,
-    "Industry Rank":37,
+    "Industry Rank":39,
     "FFA Rank":24,
-    "Diff":13,
+    "Diff":15,
     "Player":"Derrick Henry",
     "Rookie":"",
     "Pos":"RB",
@@ -572,12 +562,12 @@
   {
     "Value":6.0,
     "Industry Rank":23,
-    "FFA Rank":17,
-    "Diff":6,
-    "Player":"Chigoziem Okonkwo",
+    "FFA Rank":21,
+    "Diff":2,
+    "Player":"Gunnar Helm",
     "Rookie":"",
     "Pos":"TE",
-    "Team":"WAS"
+    "Team":"TEN"
   },
   {
     "Value":6.0,
@@ -592,12 +582,12 @@
   {
     "Value":6.0,
     "Industry Rank":24,
-    "FFA Rank":21,
-    "Diff":3,
-    "Player":"Gunnar Helm",
+    "FFA Rank":17,
+    "Diff":7,
+    "Player":"Chigoziem Okonkwo",
     "Rookie":"",
     "Pos":"TE",
-    "Team":"TEN"
+    "Team":"WAS"
   },
   {
     "Value":5.0,
@@ -651,9 +641,9 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":50,
+    "Industry Rank":49,
     "FFA Rank":24,
-    "Diff":26,
+    "Diff":25,
     "Player":"David Njoku",
     "Rookie":"",
     "Pos":"TE",
@@ -681,9 +671,9 @@
   },
   {
     "Value":4.0,
-    "Industry Rank":42,
+    "Industry Rank":41,
     "FFA Rank":36,
-    "Diff":6,
+    "Diff":5,
     "Player":"Jalen Milroe",
     "Rookie":"",
     "Pos":"QB",
@@ -701,9 +691,9 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":49,
+    "Industry Rank":50,
     "FFA Rank":47,
-    "Diff":2,
+    "Diff":3,
     "Player":"Darren Waller",
     "Rookie":"",
     "Pos":"TE",
