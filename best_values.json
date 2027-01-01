@@ -71,9 +71,9 @@
   },
   {
     "Value":62.0,
-    "Industry Rank":27,
+    "Industry Rank":26,
     "FFA Rank":12,
-    "Diff":15,
+    "Diff":14,
     "Player":"Emeka Egbuka",
     "Rookie":"",
     "Pos":"WR",
@@ -131,9 +131,9 @@
   },
   {
     "Value":48.0,
-    "Industry Rank":17,
+    "Industry Rank":18,
     "FFA Rank":9,
-    "Diff":8,
+    "Diff":9,
     "Player":"Quinshon Judkins",
     "Rookie":"",
     "Pos":"RB",
@@ -151,9 +151,9 @@
   },
   {
     "Value":43.0,
-    "Industry Rank":32,
+    "Industry Rank":33,
     "FFA Rank":10,
-    "Diff":22,
+    "Diff":23,
     "Player":"TreVeyon Henderson",
     "Rookie":"",
     "Pos":"RB",
@@ -161,9 +161,9 @@
   },
   {
     "Value":42.0,
-    "Industry Rank":29,
+    "Industry Rank":28,
     "FFA Rank":11,
-    "Diff":18,
+    "Diff":17,
     "Player":"Bucky Irving",
     "Rookie":"",
     "Pos":"RB",
@@ -178,16 +178,6 @@
     "Rookie":"",
     "Pos":"RB",
     "Team":"NYJ"
-  },
-  {
-    "Value":40.0,
-    "Industry Rank":50,
-    "FFA Rank":26,
-    "Diff":24,
-    "Player":"A.J. Brown",
-    "Rookie":"",
-    "Pos":"WR",
-    "Team":"PHI"
   },
   {
     "Value":39.0,
@@ -261,16 +251,6 @@
   },
   {
     "Value":30.0,
-    "Industry Rank":36,
-    "FFA Rank":16,
-    "Diff":20,
-    "Player":"Josh Jacobs",
-    "Rookie":"",
-    "Pos":"RB",
-    "Team":"GB"
-  },
-  {
-    "Value":30.0,
     "Industry Rank":23,
     "FFA Rank":17,
     "Diff":6,
@@ -280,24 +260,24 @@
     "Team":"CIN"
   },
   {
+    "Value":30.0,
+    "Industry Rank":36,
+    "FFA Rank":16,
+    "Diff":20,
+    "Player":"Josh Jacobs",
+    "Rookie":"",
+    "Pos":"RB",
+    "Team":"GB"
+  },
+  {
     "Value":29.0,
-    "Industry Rank":28,
+    "Industry Rank":29,
     "FFA Rank":18,
-    "Diff":10,
+    "Diff":11,
     "Player":"Saquon Barkley",
     "Rookie":"",
     "Pos":"RB",
     "Team":"PHI"
-  },
-  {
-    "Value":28.0,
-    "Industry Rank":10,
-    "FFA Rank":3,
-    "Diff":7,
-    "Player":"Jayden Daniels",
-    "Rookie":"",
-    "Pos":"QB",
-    "Team":"WAS"
   },
   {
     "Value":28.0,
@@ -306,6 +286,16 @@
     "Diff":37,
     "Player":"Jalon Daniels",
     "Rookie":"Rookie",
+    "Pos":"QB",
+    "Team":"WAS"
+  },
+  {
+    "Value":28.0,
+    "Industry Rank":10,
+    "FFA Rank":3,
+    "Diff":7,
+    "Player":"Jayden Daniels",
+    "Rookie":"",
     "Pos":"QB",
     "Team":"WAS"
   },
@@ -320,10 +310,20 @@
     "Team":"BAL"
   },
   {
-    "Value":25.0,
-    "Industry Rank":33,
-    "FFA Rank":20,
+    "Value":26.0,
+    "Industry Rank":50,
+    "FFA Rank":37,
     "Diff":13,
+    "Player":"Jayden Higgins",
+    "Rookie":"",
+    "Pos":"WR",
+    "Team":"HOU"
+  },
+  {
+    "Value":25.0,
+    "Industry Rank":32,
+    "FFA Rank":20,
+    "Diff":12,
     "Player":"RJ Harvey",
     "Rookie":"",
     "Pos":"RB",
@@ -331,9 +331,9 @@
   },
   {
     "Value":24.0,
-    "Industry Rank":24,
+    "Industry Rank":25,
     "FFA Rank":21,
-    "Diff":3,
+    "Diff":4,
     "Player":"Kyren Williams",
     "Rookie":"",
     "Pos":"RB",
@@ -531,9 +531,9 @@
   },
   {
     "Value":6.0,
-    "Industry Rank":35,
+    "Industry Rank":36,
     "FFA Rank":16,
-    "Diff":19,
+    "Diff":20,
     "Player":"Mark Andrews",
     "Rookie":"",
     "Pos":"TE",
@@ -601,9 +601,9 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":39,
+    "Industry Rank":38,
     "FFA Rank":31,
-    "Diff":8,
+    "Diff":7,
     "Player":"Elijah Arroyo",
     "Rookie":"",
     "Pos":"TE",
@@ -641,9 +641,9 @@
   },
   {
     "Value":5.0,
-    "Industry Rank":49,
+    "Industry Rank":50,
     "FFA Rank":24,
-    "Diff":25,
+    "Diff":26,
     "Player":"David Njoku",
     "Rookie":"",
     "Pos":"TE",
@@ -691,9 +691,9 @@
   },
   {
     "Value":3.0,
-    "Industry Rank":50,
+    "Industry Rank":49,
     "FFA Rank":47,
-    "Diff":3,
+    "Diff":2,
     "Player":"Darren Waller",
     "Rookie":"",
     "Pos":"TE",
